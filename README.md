@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Welcome to your Lovable project
 
 ## Project info
@@ -71,3 +72,7 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+=======
+# rami
+Real-estate plots and parcels smart-contract management on Ethereum blockchain to implement immutable data storage
+>>>>>>> b954d4d7efa1a59bb0d60e726aa6744349104f00
